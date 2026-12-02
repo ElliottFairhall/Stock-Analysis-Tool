@@ -1,6 +1,6 @@
 # Stock comparison - Architecture and design rationale
 
-*Last updated: 2026-11-07 · commit 8a9bd36d4*
+*Last updated: 2026-12-02 · commit c2f7a6232*
 
 ## 1. Purpose and scope
 
@@ -24,31 +24,9 @@ error-handling work.
 
 ## 3. Architecture at a glance
 
-```mermaid
-graph LR
-    visitor["Visitor - web browser"]
-    app["app.py - Streamlit script"]
-    ui["src/ui.py - Streamlit page sections"]
-    data["src/data.py - yfinance download, st.cache_data"]
-    news["src/news.py - requests and defusedxml RSS parser"]
-    analysis["src/analysis.py - pandas, NumPy, VADER"]
-    charts["src/charts.py - Plotly figures"]
-    universe["src/universe.py - curated company table"]
-    yahoo["Yahoo Finance - prices through yfinance, headlines as RSS over HTTPS"]
-    favicon["Google favicon service - logo images fetched by the browser"]
+![Architecture at a glance diagram](diagrams/architecture-at-a-glance.png)
 
-    visitor -->|picks stocks and period in| ui
-    ui -->|returns choices to| app
-    app -->|requests prices from| data
-    data -->|downloads from| yahoo
-    data -->|falls back to RSS through| news
-    news -->|downloads from| yahoo
-    app -->|computes statistics and tone with| analysis
-    app -->|renders sections with| ui
-    ui -->|draws figures with| charts
-    ui -->|looks up names and logos in| universe
-    visitor -->|loads logos from| favicon
-```
+Diagram source: [architecture-at-a-glance.drawio](diagrams/architecture-at-a-glance.drawio)
 
 - Server-side network calls go to Yahoo only; the favicon requests come from the visitor's browser.
 - Prices and headlines are cached for 15 minutes.
