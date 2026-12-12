@@ -3,7 +3,7 @@
 > Architecture and design rationale: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://elliottfairhall-stock-analysis-tool-main-pgogm7.streamlit.app/)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://stock-analysis-tool-ncaioawfpnpuckmskgxicd.streamlit.app/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Compare up to eight stocks over a period of your choice: how they moved, how bumpy the ride was, how they relate to each
