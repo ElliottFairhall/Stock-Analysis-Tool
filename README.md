@@ -47,4 +47,4 @@ fetched by your browser from Google's favicon service. This is not investment ad
 
 `check_yfinance.py` is a manual script that tests the live connection; the automated tests never touch the network.
 
-Part of [Data Flakes](https://www.data-flakes.dev/).
+Part of [Data Flakes](https://www.data-flakes.dev/). See the other [projects](https://www.data-flakes.dev/projects/).
