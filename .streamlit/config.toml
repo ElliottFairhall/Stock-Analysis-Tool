@@ -26,6 +26,5 @@ borderColor = "#27364E"
 
 [server]
 headless = true
-port = 8505
 enableCORS = false
 enableXsrfProtection = false
